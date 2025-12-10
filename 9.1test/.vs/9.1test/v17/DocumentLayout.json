@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\source\\repos\\9.1\\9.1test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0A982B2-54B4-A887-B8B0-9DADD7EE8683}|9.1test.vcxproj|C:\\Users\\User\\source\\repos\\9.1\\9.1test\\9.1test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{C0A982B2-54B4-A887-B8B0-9DADD7EE8683}|9.1test.vcxproj|solutionrelative:9.1test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "9.1test.cpp",
+              "DocumentMoniker": "C:\\Users\\User\\source\\repos\\9.1\\9.1test\\9.1test.cpp",
+              "RelativeDocumentMoniker": "9.1test.cpp",
+              "ToolTip": "C:\\Users\\User\\source\\repos\\9.1\\9.1test\\9.1test.cpp",
+              "RelativeToolTip": "9.1test.cpp",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-12-09T22:49:36.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
